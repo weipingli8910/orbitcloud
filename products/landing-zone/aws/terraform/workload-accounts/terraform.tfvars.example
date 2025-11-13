@@ -1,0 +1,20 @@
+# Workload Account Configuration
+# Copy this file to terraform.tfvars and update with your values
+
+aws_region        = "us-east-1"
+account_name      = "dev-workload-01"
+environment       = "dev"
+project_name      = "my-project"
+
+# Security Configuration
+centralized_cloudtrail_bucket = "my-org-cloudtrail-centralized-123456789"
+cloudtrail_kms_key_id        = "arn:aws:kms:us-east-1:123456789:key/xxxxx"
+config_bucket_name           = "my-org-config-123456789"
+flow_logs_destination        = "arn:aws:s3:::my-org-flow-logs-123456789"
+
+# Network Configuration
+vpc_cidr            = "10.0.0.0/16"
+public_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs = ["10.0.11.0/24", "10.0.12.0/24"]
+availability_zones  = ["us-east-1a", "us-east-1b"]
+
